@@ -1,2 +1,1 @@
-# Smart_Carelink
-our project repo
+# Smart CareLink Project
